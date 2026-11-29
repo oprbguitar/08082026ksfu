@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261128.1502",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-11-28",
-    actualizadoEn: "2026-11-28T15:02:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261129.0227",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-11-29",
+    actualizadoEn: "2026-11-29T02:27:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,10 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3619 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3621 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN", numero:"D000125-2026-MIDIS/P65-DE", rango:"Res", sector:"MIDIS", fecha:"2026-11-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Jefa de la Unidad de Administración del Programa Nacional de Asistencia Solidaria “Pensión 65”", entidad:"DESARROLLO E INCLUSIÓN SOCIAL", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2579451-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1048-2026/MINSA", rango:"RM", sector:"MINSA", fecha:"2026-11-28", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de Ejecutivo Adjunto II del Despacho Ministerial a los Estados Unidos de América, en comisión de servicios", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2579464-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"486-2026-MINEM/DM", rango:"RM", sector:"MINEM", fecha:"2026-11-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Otorgan concesión temporal a favor de FENIX POWER PERÚ S.A. para el proyecto “Parque Solar Cahuachi”, ubicado en el departamento de Ica", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2575778-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"0663-2026-MTC/17.03", rango:"Res", sector:"MTC", fecha:"2026-11-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan a la empresa VERITECK E.I.R.L., por el plazo de cinco (05) años, para operar como Centro de Inspección Técnica Vehicular Móvil, con una (01) Línea de Inspección Técnica Tipo Menor", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2578023-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000840-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-11-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefecto Distrital de Santiago de Chuco, provincia de Santiago de Chuco, región La Libertad", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2578654-1", verificado:true, evidencia:"oficial" },
