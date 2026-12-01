@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261130.0321",          // <- debe coincidir con version.json
+    version: "20261130.2101",          // <- debe coincidir con version.json
     ultimaActualizacion: "2026-11-30",
-    actualizadoEn: "2026-11-30T03:21:00-05:00",   // lo reescribe scripts/publicar.mjs
+    actualizadoEn: "2026-11-30T21:01:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,12 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3656 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3660 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1050-2026/MINSA", rango:"RM", sector:"MINSA", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Director General de la Dirección de Redes Integradas de Salud Lima Centro", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2579478-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"539-2026-EF/52", rango:"RM", sector:"MEF", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Resolución Ministerial que aprueba el Documento denominado “Estrategia de Gestión Integral de Activos y Pasivos 2027 - 2030”", entidad:"ECONOMÍA Y FINANZAS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2579740-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN", numero:"174-2026-PRONIS-CG", rango:"Res", sector:"MINSA", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Jefa de la Sub Unidad de Verificación Técnica de la Unidad de Estudios Definitivos del Programa Nacional de Inversiones en Salud (PRONIS)", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2579763-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"286-2026-IN", rango:"RS", sector:"MININTER", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban reasignación en el cargo de Oficiales Generales de Armas de la Policía Nacional del Perú", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2579781-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000846-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefectos(as) Distritales en las regiones de Madre de Dios y Cusco", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2579310-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000851-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefectos(as) Distritales en las regiones de Huancavelica, La Libertad y Lima", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2579328-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000860-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-11-30", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefectos(as) Distritales en las regiones de Cajamarca y Cusco", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2579388-1", verificado:true, evidencia:"oficial" },
