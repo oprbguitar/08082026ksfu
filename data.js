@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261204.0257",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-04",
-    actualizadoEn: "2026-12-04T02:57:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261205.0245",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-05",
+    actualizadoEn: "2026-12-05T02:45:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,15 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3796 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3803 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01632-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-04", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de oficial de la Fuerza Aérea del Perú al Reino de los Países Bajos, en misión de estudios", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2581604-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"000431-2026-MC", rango:"RM", sector:"MINCUL", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Modifican el Reglamento de uso sostenible y visita turística para la conservación de la Llaqta o Ciudad Inka de Machupicchu, y dictan otras disposiciones", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2581609-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"000432-2026-MC", rango:"RM", sector:"MINCUL", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Modifican el Reglamento de Uso Turístico Sostenible de la Red de Caminos Inka del Santuario Histórico de Machupicchu, y dictan otras disposiciones", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2581617-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"443-2026-VIVIENDA", rango:"RM", sector:"MVCS", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan Transferencia Financiera a favor del Fondo MIVIVIENDA S.A., destinada a la ejecución del Bono Familiar Habitacional en la modalidad de Adquisición de Vivienda Nueva", entidad:"VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2581746-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1811-2026-IN", rango:"RM", sector:"MININTER", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Jefe de Abastecimiento de la Oficina de Abastecimiento de la Oficina General de Administración y Finanzas del Ministerio", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2581980-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"009-2026-MINCETUR", rango:"RS", sector:"MINCETUR", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan representantes de las entidades públicas y privadas que integran el Consejo Directivo de la Comisión de Promoción del Perú para la Exportación y el Turismo - PROMPERÚ", entidad:"COMERCIO EXTERIOR Y TURISMO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2582024-1", verificado:true, evidencia:"oficial" },
+    { tipo:"DECRETO SUPREMO", numero:"277-2026-EF", rango:"DS", sector:"MEF", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de la Reserva de Contingencia", entidad:"ECONOMÍA Y FINANZAS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2582027-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"0664-2026-MTC/17.03", rango:"Res", sector:"MTC", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan a la empresa REVISIONES MAKALU S.A.C., la modificación de la autorización de funcionamiento como Centro de Inspección Técnica Vehicular Fijo en local ubicado en el distrito de Bellavista, Provincia Constitucional del Callao", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2578035-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"702-2026-MTC/01.02", rango:"RM", sector:"MTC", fecha:"2026-12-04", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de inspector de la Dirección General de Aeronáutica Civil a los Estados Unidos de América, en comisión de servicios", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2580177-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000325-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-04", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Sitio Arqueológico Santa Rosa, ubicado en el distrito de Comandante Noel, provincia de Casma, departamento de Áncash", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2580522-1", verificado:true, evidencia:"oficial" },
