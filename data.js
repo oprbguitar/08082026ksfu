@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261205.1529",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-05",
-    actualizadoEn: "2026-12-05T15:29:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261206.0231",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-06",
+    actualizadoEn: "2026-12-06T02:31:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,9 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3827 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3828 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01643-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-05", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje del Director de la Dirección de Respuesta del INDECI y Punto Focal Operativo INSARAG del Perú a la República de El Salvador, en comisión de servicios", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2582037-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"505-2026-MINEM/DM", rango:"RM", sector:"MINEM", fecha:"2026-12-05", origen:"ejecutivo", accion:"promulgada", sumilla:"Establecen con carácter temporal la servidumbre de ocupación a favor de ENGIE ENERGÍA PERÚ S.A.A., para la instalación de una estación de medición del recurso solar y el desarrollo de los estudios de factibilidad relacionados con la actividad de generación de energía eléctrica del proyecto “Central Solar Chiribaya”, ubicada en el distrito de El Algarrobal, provincia de Ilo, departamento de Moquegua", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2580123-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000044-2026-DSFL-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-05", origen:"ejecutivo", accion:"promulgada", sumilla:"Disponen el inicio del procedimiento de saneamiento físico legal respecto del área integrante del Bien Inmueble Prehispánico Vichama, ubicada en el distrito de Végueta, provincia de Huaura, departamento de Lima", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2581202-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN JEFATURAL", numero:"061-2026-MIDAGRI-AGROMERCADO/J", rango:"Res", sector:"MIDAGRI", fecha:"2026-12-05", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Director de la Dirección de Promoción y Articulación Comercial de Agromercado", entidad:"DESARROLLO AGRARIO Y RIEGO", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2581564-1", verificado:true, evidencia:"oficial" },
