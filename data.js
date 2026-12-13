@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261212.0434",          // <- debe coincidir con version.json
+    version: "20261212.2326",          // <- debe coincidir con version.json
     ultimaActualizacion: "2026-12-12",
-    actualizadoEn: "2026-12-12T04:34:00-05:00",   // lo reescribe scripts/publicar.mjs
+    actualizadoEn: "2026-12-12T23:26:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,11 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3963 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3966 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"450-2026-VIVIENDA", rango:"RM", sector:"MVCS", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan Transferencia Financiera a favor de la empresa Servicio de Agua Potable y Alcantarillado de Lima (SEDAPAL), para financiar la distribución gratuita de agua potable mediante camiones cisterna a la población en el ámbito de su responsabilidad que no cuenta con acceso al servicio de agua potable", entidad:"VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583209-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1073-2026/MINSA", rango:"RM", sector:"MINSA", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban la Guía Técnica para la detección de conducta suicida, evaluación de riesgo suicida y manejo de la conducta suicida", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583210-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"243-2026/VIVIENDA/VMCS/PNSU/DE", rango:"Res", sector:"MVCS", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban actualización del Manual de Clasificador de Cargos (MCC) del Programa Nacional de Saneamiento Urbano – PNSU", entidad:"VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583220-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN", numero:"0039-2026-SUNEDU-CD", rango:"Res", sector:"MINEDU", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban modificación de licencia institucional solicitada por la Universidad Nacional Federico Villarreal", entidad:"SUPERINTENDENCIA NACIONAL DE EDUCACION SUPERIOR UNIVERSITARIA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2582781-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"772-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan representantes ante el Directorio Ejecutivo Binacional del Plan Binacional de Desarrollo de la Región Fronteriza Perú-Ecuador, el Directorio del Fondo Binacional para la Paz y el Desarrollo Perú-Ecuador y el Grupo Binacional de Promoción de la Inversión Privada Perú-Ecuador", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2582785-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN JEFATURAL", numero:"000191-2026-ANIN/JEF", rango:"Res", sector:"PCM", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Modifican la Resolución Jefatural N° 000218-2025-ANIN/JEF, sobre delegación de facultades al Jefe de la Oficina de Administración de la ANIN", entidad:"PRESIDENCIA DEL CONSEJO DE MINISTROS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2582787-1", verificado:true, evidencia:"oficial" },
