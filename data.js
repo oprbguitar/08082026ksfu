@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261212.2326",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-12",
-    actualizadoEn: "2026-12-12T23:26:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261213.1634",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-13",
+    actualizadoEn: "2026-12-13T16:34:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,14 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3966 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3972 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000929-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefectos(as) Distritales en diversas regiones del país", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583182-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN", numero:"000138-2026-SANIPES/PE", rango:"Res", sector:"MINCUL", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Ejecutiva de la Unidad de Atención al Ciudadano y Gestión Documental de la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (SANIPES)", entidad:"AUTORIDAD NACIONAL DE SANIDAD E INOCUIDAD EN PESCA Y ACUICULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583212-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01660-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-13", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal de la Marina de Guerra del Perú a bordo del B.A.P. “CARRASCO”, para participar en la Trigésima Tercera Expedición Científica del Perú a la Antártida (ANTAR XXXIII)", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583213-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN", numero:"000137-2026-SANIPES/PE", rango:"Res", sector:"MINCUL", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Disponen la asignación temporal de funciones de las Oficinas Desconcentradas Sanitarias establecidas en la Sección Segunda del Reglamento de Organización y Funciones de la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (SANIPES)", entidad:"AUTORIDAD NACIONAL DE SANIDAD E INOCUIDAD EN PESCA Y ACUICULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583215-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1830-2026-IN", rango:"RM", sector:"MININTER", fecha:"2026-12-13", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal policial a Colombia, en comisión de servicios", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583217-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000914-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefectos(as) Distritales en las regiones Pasco, Huánuco y Áncash", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583218-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"450-2026-VIVIENDA", rango:"RM", sector:"MVCS", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan Transferencia Financiera a favor de la empresa Servicio de Agua Potable y Alcantarillado de Lima (SEDAPAL), para financiar la distribución gratuita de agua potable mediante camiones cisterna a la población en el ámbito de su responsabilidad que no cuenta con acceso al servicio de agua potable", entidad:"VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583209-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1073-2026/MINSA", rango:"RM", sector:"MINSA", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban la Guía Técnica para la detección de conducta suicida, evaluación de riesgo suicida y manejo de la conducta suicida", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583210-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"243-2026/VIVIENDA/VMCS/PNSU/DE", rango:"Res", sector:"MVCS", fecha:"2026-12-12", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban actualización del Manual de Clasificador de Cargos (MCC) del Programa Nacional de Saneamiento Urbano – PNSU", entidad:"VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583220-1", verificado:true, evidencia:"oficial" },
