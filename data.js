@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261213.1634",          // <- debe coincidir con version.json
+    version: "20261213.1917",          // <- debe coincidir con version.json
     ultimaActualizacion: "2026-12-13",
-    actualizadoEn: "2026-12-13T16:34:00-05:00",   // lo reescribe scripts/publicar.mjs
+    actualizadoEn: "2026-12-13T19:17:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,11 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 3972 normas · enlaces verificados uno por uno
+   Desde 20260728 · 3975 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"00439-2026-PRODUCE", rango:"RM", sector:"PRODUCE", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan transferencias financieras a favor del Núcleo Ejecutor de Compras del Sector Productivo de Textil-Confecciones, Núcleo Ejecutor de Compras del Sector Productivo de Cuero y Calzado y del Núcleo Ejecutor de Compras del Sector Productivo de Muebles, bienes de madera, bienes de materias primas no maderables y/o bienes de plástico", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583225-1", verificado:true, evidencia:"oficial" },
+    { tipo:"DECRETO DE URGENCIA", numero:"023-2026", rango:"DU", sector:"PCM", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Decreto de Urgencia que autoriza el otorgamiento de una bonificación económica extraordinaria a los conductores de vehículos automotores menores (L3 y L5) en los departamentos de Loreto, Ucayali y Madre de Dios", entidad:"DECRETOS DE URGENCIA", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583230-1", verificado:true, evidencia:"oficial" },
+    { tipo:"DECRETO SUPREMO", numero:"021-2026-SA", rango:"DS", sector:"MINSA", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Decreto Supremo que declara emergencia sanitaria por riesgo de brotes y epidemias de enfermedades transmisibles y de afectación de la continuidad de los servicios de salud, en el contexto del Fenómeno El Niño 2026-2027, a nivel nacional", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2583230-2", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000929-2026-IN-VOI-DGIN", rango:"Res", sector:"MININTER", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Subprefectos(as) Distritales en diversas regiones del país", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583182-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN", numero:"000138-2026-SANIPES/PE", rango:"Res", sector:"MINCUL", fecha:"2026-12-13", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Ejecutiva de la Unidad de Atención al Ciudadano y Gestión Documental de la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (SANIPES)", entidad:"AUTORIDAD NACIONAL DE SANIDAD E INOCUIDAD EN PESCA Y ACUICULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583212-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01660-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-13", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal de la Marina de Guerra del Perú a bordo del B.A.P. “CARRASCO”, para participar en la Trigésima Tercera Expedición Científica del Perú a la Antártida (ANTAR XXXIII)", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583213-1", verificado:true, evidencia:"oficial" },
