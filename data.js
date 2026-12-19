@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261218.0744",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-18",
-    actualizadoEn: "2026-12-18T07:44:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261219.2411",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-19",
+    actualizadoEn: "2026-12-19T24:11:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,10 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4158 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4160 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"000540-2026/MINEM-DM", rango:"RM", sector:"MINEM", fecha:"2026-12-18", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan transferencia financiera a favor de PETROPERÚ S.A. para financiar su Plan de Desvinculación Voluntaria, en el marco del D.U. N° 010-2025, durante el Año Fiscal 2026", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585163-1", verificado:true, evidencia:"oficial" },
+    { tipo:"LEY", numero:"32757", rango:"Ley", sector:"CONGRESO", fecha:"2026-12-18", origen:"congreso", accion:"promulgada", sumilla:"Ley de la Pequeña Minería y Minería Artesanal", entidad:"CONGRESO DE LA REPÚBLICA", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585383-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"0202-2026-MINEM/DGE", rango:"Res", sector:"MINEM", fecha:"2026-12-18", origen:"ejecutivo", accion:"promulgada", sumilla:"Otorgan a favor de acciona.org Perú la concesión eléctrica rural para desarrollar la actividad de dotación de energía eléctrica mediante generación autónoma con fuentes no convencionales en el “Sistema Eléctrico Rural Fotovoltaico en los Departamentos de Amazonas y Loreto - LC27”", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2578577-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000336-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-18", origen:"ejecutivo", accion:"promulgada", sumilla:"Prorrogan el plazo de la determinación de la protección provisional del sitio arqueológico Huaca Flores, ubicado en el distrito, provincia y departamento de Lambayeque", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584163-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"D000049-2026-MIDAGRI-SENASA-DSV", rango:"Res", sector:"MIDAGRI", fecha:"2026-12-18", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban los Lineamientos específicos para la autorización a personas jurídicas, públicas o privadas, para prestar servicios oficiales de diagnóstico fitosanitario de plagas para productos vegetales de exportación del Servicio Nacional de Sanidad Agraria", entidad:"DESARROLLO AGRARIO Y RIEGO", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584165-1", verificado:true, evidencia:"oficial" },
