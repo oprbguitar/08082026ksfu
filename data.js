@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261219.0705",          // <- debe coincidir con version.json
+    version: "20261219.2359",          // <- debe coincidir con version.json
     ultimaActualizacion: "2026-12-19",
-    actualizadoEn: "2026-12-19T07:05:00-05:00",   // lo reescribe scripts/publicar.mjs
+    actualizadoEn: "2026-12-19T23:59:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,12 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4197 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4201 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN JEFATURAL", numero:"000188-2026-SIS/J", rango:"Res", sector:"MINSA", fecha:"2026-12-19", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban el “Documento Normativo Técnico que regula el registro, evaluación y financiamiento de los procedimientos especiales tercerizados para la atención integral de los asegurados SIS en estado crítico en la UPSS Cuidados Intensivos de IPRESS privadas”", entidad:"SEGURO INTEGRAL DE SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585405-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"2003-2026-IN", rango:"RM", sector:"MININTER", fecha:"2026-12-19", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal policial a Argentina, en comisión de servicios", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585407-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"249-2026-VIVIENDA/VMCS/PNSU/DE", rango:"Res", sector:"MVCS", fecha:"2026-12-19", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Responsable de la Unidad para la Mejora de la Prestación de los Servicios del Programa Nacional de Saneamiento Urbano", entidad:"VIVIENDA, CONSTRUCCIÓN Y SANEAMIENTO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585409-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN JEFATURAL", numero:"D000218-2026-MIDAGRI-SENASA-JN", rango:"Res", sector:"MIDAGRI", fecha:"2026-12-19", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Director General de la Dirección de Insumos Agropecuarios e Inocuidad Agroalimentaria del SENASA", entidad:"DESARROLLO AGRARIO Y RIEGO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585410-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"0696-2026-MTC/17.03", rango:"Res", sector:"MTC", fecha:"2026-12-19", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan a ALPINO DEL SUR S.A.C. la modificación de la autorización de funcionamiento como Centro de Inspección Técnica Vehicular Fijo, otorgada mediante la R.D. N.º 0056-2024-MTC/17.03", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583429-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN", numero:"000250-2026-ITP/DE", rango:"Res", sector:"PRODUCE", fecha:"2026-12-19", origen:"ejecutivo", accion:"promulgada", sumilla:"Modifican el “Tarifario de Servicios Tecnológicos del Centro de Innovación Productiva y Transferencia Tecnológica Forestal Pucallpa – CITEforestal Pucallpa”", entidad:"INSTITUTO TECNOLÓGICO DE LA PRODUCCIÓN", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584632-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000334-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-19", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Sitio Arqueológico de Tambo, ubicado en el distrito de Huayllay, provincia y departamento de Pasco", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584652-1", verificado:true, evidencia:"oficial" },
