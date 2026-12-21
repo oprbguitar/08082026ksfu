@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261220.0714",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-20",
-    actualizadoEn: "2026-12-20T07:14:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261221.1018",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-21",
+    actualizadoEn: "2026-12-21T10:18:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,16 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4213 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4221 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"397-2026-TR", rango:"RM", sector:"MTPE", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Coordinadora en Procesos de Selección y Contratos de la Oficina de Abastecimiento y Servicios Auxiliares de la Oficina General de Administración", entidad:"TRABAJO Y PROMOCIÓN DEL EMPLEO", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585290-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"734-2026-MTC/01.03", rango:"RM", sector:"MTC", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Renuevan concesión otorgada mediante R.M. N° 176-2003-MTC/03 y adecuada al régimen de Concesión Única a través de la R.M. N° 083-2014-MTC/03, de titularidad de la empresa CABLE VIDEO PERU S.A.C., para la prestación de servicios públicos de telecomunicaciones, en todo el territorio de la República", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585365-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN JEFATURAL", numero:"000096-2026-FONDEPES/J", rango:"Res", sector:"PRODUCE", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Asesora I de la Jefatura del FONDEPES", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585412-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"047-2026-EM", rango:"RS", sector:"MINEM", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Aceptan renuncia de Viceministro de Electricidad del Ministerio de Energía y Minas", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585414-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"048-2026-EM", rango:"RS", sector:"MINEM", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Viceministro de Electricidad del Ministerio de Energía y Minas", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585414-2", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"217-2026-RE", rango:"RS", sector:"RREE", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Dan por terminadas funciones de Cónsul General del Perú en Frankfurt, República Federal de Alemania", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585414-3", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"218-2026-RE", rango:"RS", sector:"RREE", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Dan por terminadas funciones de Embajador Extraordinario y Plenipotenciario del Perú en el Reino de Noruega y de Embajador Extraordinario y Plenipotenciario del Perú ante Islandia", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585414-4", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"219-2026-RE", rango:"RS", sector:"RREE", fecha:"2026-12-21", origen:"ejecutivo", accion:"promulgada", sumilla:"Incorporan al Servicio Diplomático de la República e inscriben en el Escalafón del Servicio Diplomático con la categoría de Tercer Secretario a alumnos de la Academia Diplomática del Perú Javier Pérez de Cuéllar", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585415-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"755-2026-MINEDU", rango:"RM", sector:"MINEDU", fecha:"2026-12-20", origen:"ejecutivo", accion:"promulgada", sumilla:"Dan por concluida encargatura y designan Director de la Institución Educativa Pública Liceo Naval Almirante Guise", entidad:"EDUCACIÓN", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585287-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN SUPREMA", numero:"213-2026-RE", rango:"RS", sector:"RREE", fecha:"2026-12-20", origen:"ejecutivo", accion:"promulgada", sumilla:"Dan por terminadas funciones de Cónsul General del Perú en San Pablo, República Federativa del Brasil", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585393-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN SUPREMA", numero:"214-2026-RE", rango:"RS", sector:"RREE", fecha:"2026-12-20", origen:"ejecutivo", accion:"promulgada", sumilla:"Dan por terminadas funciones de Cónsul General del Perú en Seattle, Estados Unidos de América", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585393-2", verificado:true, evidencia:"oficial" },
