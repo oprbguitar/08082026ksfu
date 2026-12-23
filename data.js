@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261222.1806",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-22",
-    actualizadoEn: "2026-12-22T18:06:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261223.0100",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-23",
+    actualizadoEn: "2026-12-23T01:00:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,11 +184,12 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4273 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4274 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"455-2026-MINCETUR", rango:"RM", sector:"MINCETUR", fecha:"2026-12-22", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de Viceministra de Comercio Exterior a Bolivia, en comisión de servicios", entidad:"COMERCIO EXTERIOR Y TURISMO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2585846-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN", numero:"001646-PE-ESSALUD-2026", rango:"Res", sector:"MTPE", fecha:"2026-12-22", origen:"ejecutivo", accion:"promulgada", sumilla:"Ratifican el Presupuesto Institucional Modificado (PIM) del Año Fiscal 2026 del Seguro Social de Salud – ESSALUD", entidad:"TRABAJO Y PROMOCIÓN DEL EMPLEO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586029-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN", numero:"001647-PE-ESSALUD-2026", rango:"Res", sector:"MTPE", fecha:"2026-12-22", origen:"ejecutivo", accion:"promulgada", sumilla:"Ratifican el Presupuesto Institucional de Apertura (PIA) del Año Fiscal 2027 del Seguro Social de Salud – ESSALUD", entidad:"TRABAJO Y PROMOCIÓN DEL EMPLEO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586032-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"824-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-22", origen:"ejecutivo", accion:"promulgada", sumilla:"Modifican la Resolución Ministerial N° 0963-2025-RE, sobre delegación de facultades en el/la Secretario/a General del Ministerio", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586092-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"000527-2026-DM/MINEM", rango:"RM", sector:"MINEM", fecha:"2026-12-22", origen:"ejecutivo", accion:"promulgada", sumilla:"Otorgan a favor de la empresa ALUPAR PERÚ S.A.C. la concesión definitiva para desarrollar la actividad de transmisión de energía eléctrica en el proyecto “ITC SE Lambayeque Norte 220 kV con Seccionamiento de la LT 220 kV Chiclayo Oeste – La Niña/Felam, Ampliaciones y Subestaciones Asociadas”, ubicado en el departamento de Lambayeque", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2583048-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"002175-2026-DE-DDC-CUS/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-22", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Bien Inmueble Prehispánico denominado “Paisaje Arqueológico Qolqaraccay”, ubicado en el distrito de Saylla, provincia y departamento de Cusco", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584629-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"002176-2026-DE-DDC-CUS/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-22", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Bien Inmueble Prehispánico denominado “Sitio Arqueológico Cheqollo – Sector II”, ubicado en el distrito de San Jerónimo, provincia y departamento de Cusco", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584630-1", verificado:true, evidencia:"oficial" },
