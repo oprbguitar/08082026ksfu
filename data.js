@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261224.0853",          // <- debe coincidir con version.json
+    version: "20261224.1754",          // <- debe coincidir con version.json
     ultimaActualizacion: "2026-12-24",
-    actualizadoEn: "2026-12-24T08:53:00-05:00",   // lo reescribe scripts/publicar.mjs
+    actualizadoEn: "2026-12-24T17:54:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,13 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4359 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4364 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN", numero:"D000080-2026-OFIS-PE", rango:"Res", sector:"MIDIS", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban el Plan Operativo Institucional (POI) Anual 2027 del Pliego 041: Organismo de Focalización e Información Social, consistente con el Presupuesto Institucional de Apertura para el Año Fiscal 2027", entidad:"DESARROLLO E INCLUSIÓN SOCIAL", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586783-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"441-2026-JUS", rango:"RM", sector:"MINJUSDH", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban el Cuadragésimo Segundo Listado de Personas Beneficiarias civiles, militares y policiales del Programa de Reparaciones Económicas (PRE)", entidad:"JUSTICIA Y DERECHOS HUMANOS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586859-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"442-2026-JUS", rango:"RM", sector:"MINJUSDH", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Disponen publicación de proyecto de Reglamento del Decreto Ley N° 26113, Normas relativas al Servicio Civil de Graduandos - SECIGRA DERECHO", entidad:"JUSTICIA Y DERECHOS HUMANOS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586861-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"405-2026-TR", rango:"RM", sector:"MTPE", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan la segunda Transferencia Financiera de la Unidad Ejecutora 002: Programa Nacional de Empleo \"Jóvenes Productivos\" a favor de la Universidad Nacional del Altiplano", entidad:"TRABAJO Y PROMOCIÓN DEL EMPLEO", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586941-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"022-2026-PRODUCE", rango:"RS", sector:"PRODUCE", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Encargan funciones de Presidente Ejecutivo del Instituto del Mar del Perú - IMARPE", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586964-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000034-2026-INACAL/DN", rango:"Res", sector:"PRODUCE", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban 39 Normas Técnicas Peruanas y textos afines, y dejan sin efecto 19 NTP y textos afines, conforme al procedimiento establecido en la Ley N° 30224", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585646-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000339-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la protección provisional del Sitio Arqueológico Chalacalá Baja, ubicado en el distrito y provincia de Sullana, departamento de Piura", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585829-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000341-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-24", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Sitio Arqueológico Trinchera Sector 1 y 2 ubicado en el distrito de Chacabamba, provincia de Yarowilca, departamento de Huánuco", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585834-1", verificado:true, evidencia:"oficial" },
