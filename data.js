@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261223.0849",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-23",
-    actualizadoEn: "2026-12-23T08:49:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261224.0103",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-24",
+    actualizadoEn: "2026-12-24T01:03:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,12 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4308 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4312 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"2016-2026-IN", rango:"RM", sector:"MININTER", fecha:"2026-12-23", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban desagregación de recursos autorizados en el artículo 1 del Decreto Supremo N° 304-2026-EF a favor del Pliego 007: M. del Interior, destinados a financiar los fines del Fondo Especial para la Seguridad Ciudadana (FESC)", entidad:"INTERIOR", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586330-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"1104-2026/MINSA", rango:"RM", sector:"MINSA", fecha:"2026-12-23", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Ejecutivo Adjunto I del Centro Nacional de Abastecimiento de Recursos Estratégicos en Salud", entidad:"SALUD", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586586-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"826-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-23", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal de la Dirección de Asuntos Antárticos a la Antártida, en comisión de servicios", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586612-1", verificado:true, evidencia:"oficial" },
+    { tipo:"DECRETO SUPREMO", numero:"311-2026-EF", rango:"DS", sector:"MEF", fecha:"2026-12-23", origen:"ejecutivo", accion:"promulgada", sumilla:"Decreto Supremo que autoriza Transferencia de Partidas en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos pliegos del Gobierno Nacional y de diversos gobiernos regionales", entidad:"ECONOMÍA Y FINANZAS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2586745-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"516-2026-MINEM/DM", rango:"RM", sector:"MINEM", fecha:"2026-12-23", origen:"ejecutivo", accion:"promulgada", sumilla:"Otorgan concesión temporal a favor de FENIX POWER PERÚ S.A. para el proyecto “Parque Solar Cumbre”, ubicado en el departamento de Moquegua", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2581923-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"002137-2026-DE-DDC-CUS/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-23", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Bien Inmueble Prehispánico denominado “Paisaje Arqueológico Andenes Prehispánicos - Cedrowayqo”, ubicado en el distrito de Huayllabamba, provincia de Urubamba, departamento de Cusco", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584628-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"0698-2026-MTC/17.03", rango:"Res", sector:"MTC", fecha:"2026-12-23", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan a la empresa CITV AZPER LAB PERU S.A.C. para operar como Centro de Inspección Técnica Vehicular Fijo en local ubicado en el departamento de Moquegua", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2584846-1", verificado:true, evidencia:"oficial" },
