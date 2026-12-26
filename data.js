@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261225.2459",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-25",
-    actualizadoEn: "2026-12-25T24:59:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261226.2452",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-26",
+    actualizadoEn: "2026-12-26T24:52:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,13 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4390 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4395 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01687-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-26", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de Cadete Aspirante FAP a la República de Corea, en misión de estudios", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586818-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01684-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-26", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal militar del Ejército del Perú a Estados Unidos de América, en comisión especial, y varían fechas de designaciones", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586827-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"D000321-2026-MIDIS", rango:"RM", sector:"MIDIS", fecha:"2026-12-26", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Jefa de la Oficina General de Recursos Humanos del Ministerio", entidad:"DESARROLLO E INCLUSIÓN SOCIAL", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587004-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"D000323-2026-MIDIS", rango:"RM", sector:"MIDIS", fecha:"2026-12-26", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Director General de la Dirección General de Articulación de las Prestaciones Sociales del Ministerio", entidad:"DESARROLLO E INCLUSIÓN SOCIAL", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587005-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN", numero:"D000277-2026-MIDAGRI-SERFOR-DE", rango:"Res", sector:"MIDAGRI", fecha:"2026-12-26", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban otorgamiento de subvenciones a favor de dos (02) Entidades Ejecutoras que vienen ejecutando sus respectivos Planes de Negocio Forestal (para el hito 2), derivados del Concurso 2025 del Programa de Incentivos Forestales del Proyecto de Inversión “Mejoramiento del Fomento de las Plantaciones Forestales Comerciales para el Desarrollo Productivo Forestal en 7 Departamentos”", entidad:"DESARROLLO AGRARIO Y RIEGO", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587007-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"0714-2026-MTC/17.03", rango:"Res", sector:"MTC", fecha:"2026-12-25", origen:"ejecutivo", accion:"promulgada", sumilla:"Autorizan a la empresa REVISIONES TÉCNICAS VEHICULARES PLUS S.A.C. para operar como Centro de Inspección Técnica Vehicular Fijo, en local ubicado en el distrito de Santiago de Surco, provincia y departamento de Lima", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2585243-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"436-2026-JUS", rango:"RM", sector:"MINJUSDH", fecha:"2026-12-25", origen:"ejecutivo", accion:"promulgada", sumilla:"Cancelan por causal de renuncia el título de notaria del distrito de Santiago de Chuco, Distrito Notarial de La Libertad, y nombran notaria del distrito de Chiclayo, Distrito Notarial de Lambayeque", entidad:"JUSTICIA Y DERECHOS HUMANOS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586753-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"437-2026-JUS", rango:"RM", sector:"MINJUSDH", fecha:"2026-12-25", origen:"ejecutivo", accion:"promulgada", sumilla:"Nombran notaria del distrito de Olmos, Distrito Notarial de Lambayeque", entidad:"JUSTICIA Y DERECHOS HUMANOS", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586754-1", verificado:true, evidencia:"oficial" },
