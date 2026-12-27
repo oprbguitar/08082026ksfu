@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261226.2452",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-26",
-    actualizadoEn: "2026-12-26T24:52:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261227.2444",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-27",
+    actualizadoEn: "2026-12-27T24:44:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,11 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4395 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4398 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"845-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Agregado a la Embajada del Perú en el Reino de España", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587010-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"847-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Agregada al Consulado General del Perú en Florencia, República Italiana", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587012-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN MINISTERIAL", numero:"846-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Agregado a la Embajada del Perú en la República de Panamá", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587013-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01687-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-26", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de Cadete Aspirante FAP a la República de Corea, en misión de estudios", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586818-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"01684-2026-DE", rango:"RM", sector:"MINDEF", fecha:"2026-12-26", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje de personal militar del Ejército del Perú a Estados Unidos de América, en comisión especial, y varían fechas de designaciones", entidad:"DEFENSA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586827-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"D000321-2026-MIDIS", rango:"RM", sector:"MIDIS", fecha:"2026-12-26", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Jefa de la Oficina General de Recursos Humanos del Ministerio", entidad:"DESARROLLO E INCLUSIÓN SOCIAL", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587004-1", verificado:true, evidencia:"oficial" },
