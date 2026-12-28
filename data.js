@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261227.2444",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-27",
-    actualizadoEn: "2026-12-27T24:44:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261228.0130",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-28",
+    actualizadoEn: "2026-12-28T01:30:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,15 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4398 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4405 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000080-2026-INACAL/DM", rango:"Res", sector:"PRODUCE", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban la Norma Metrológica Peruana NMP 021:2026 “Equipos de Medición de la Energía Eléctrica (c.a.). Inspección de aceptación – Parte 31: Requisitos particulares para medidores estáticos de energía activa (clases 0,2 S; 0,5 S; 1 y 2)”", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586610-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN", numero:"I000224-2026-MTC/24-DE", rango:"Res", sector:"MTC", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Asesor II de la Dirección Ejecutiva del Programa Nacional de Telecomunicaciones – PRONATEL", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586786-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000035-2026-INACAL/DN", rango:"Res", sector:"PRODUCE", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Dejan sin efecto Normas Técnicas Peruanas sobre leche y productos lácteos y otros", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586908-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000304-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Paisaje Arqueológico Camino Prehispánico Yanacocha, Segmento 1, Segmento 2, ubicado entre los distritos de San Luis y Yauya, provincia de Carlos Fermín Fitzcarrald, departamento de Áncash", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586969-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000345-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del sitio arqueológico “Inka Chuklla”, sectores Inka Sayri, Qasapata y Mulli Kiru, ubicado en el distrito de Aucará, provincia de Lucanas, departamento de Ayacucho", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586973-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000344-2026-DGPA-VMPCIC/MC", rango:"Res", sector:"MINCUL", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Determinan la Protección Provisional del Paisaje arqueológico Terrazas de Piraucho, ubicado en el distrito de Uñón, provincia de Castilla, departamento de Arequipa", entidad:"CULTURA", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586974-1", verificado:true, evidencia:"oficial" },
+    { tipo:"DECRETO SUPREMO", numero:"034-2026-EM", rango:"DS", sector:"MINEM", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Decreto Supremo que declara en emergencia el sistema eléctrico nacional y establece medidas excepcionales y temporales para garantizar la continuidad del suministro eléctrico ante el Fenómeno El Niño 2026-2027", entidad:"ENERGÍA Y MINAS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2587017-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"845-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Agregado a la Embajada del Perú en el Reino de España", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587010-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"847-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Agregada al Consulado General del Perú en Florencia, República Italiana", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587012-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN MINISTERIAL", numero:"846-2026-RE", rango:"RM", sector:"RREE", fecha:"2026-12-27", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Agregado a la Embajada del Perú en la República de Panamá", entidad:"RELACIONES EXTERIORES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2587013-1", verificado:true, evidencia:"oficial" },
