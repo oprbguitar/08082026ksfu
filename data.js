@@ -65,9 +65,9 @@ const GOVISOR = {
   meta: {
     titulo: "GoVisor",
     subtitulo: "Observatorio del Gobierno · Perú 2026-2031",
-    version: "20261228.0130",          // <- debe coincidir con version.json
-    ultimaActualizacion: "2026-12-28",
-    actualizadoEn: "2026-12-28T01:30:00-05:00",   // lo reescribe scripts/publicar.mjs
+    version: "20261229.0205",          // <- debe coincidir con version.json
+    ultimaActualizacion: "2026-12-29",
+    actualizadoEn: "2026-12-29T02:05:00-05:00",   // lo reescribe scripts/publicar.mjs
     aviso: ""
   },
 
@@ -184,8 +184,10 @@ const GOVISOR = {
     /* NORMAS-GENERADAS-INICIO — bloque reescrito automaticamente por
        scripts/actualizar.mjs (tarea programada). No editar a mano entre marcadores. */
     /* Generado por scripts/scrape-elperuano.mjs
-   Desde 20260728 · 4405 normas · enlaces verificados uno por uno
+   Desde 20260728 · 4407 normas · enlaces verificados uno por uno
    Regenerar con: node scripts/scrape-elperuano.mjs */
+    { tipo:"DECRETO SUPREMO", numero:"316-2026-EF", rango:"DS", sector:"MEF", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Decreto Supremo que autoriza Crédito Suplementario en el Presupuesto del Sector Público para el Año Fiscal 2026 a favor de diversos Pliegos del Gobierno Nacional y de los Gobiernos Regionales", entidad:"ECONOMÍA Y FINANZAS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2587399-1", verificado:true, evidencia:"oficial" },
+    { tipo:"RESOLUCIÓN SUPREMA", numero:"332-2026-PCM", rango:"RS", sector:"PCM", fecha:"2026-12-28", origen:"viaje", accion:"promulgada", sumilla:"Autorizan viaje del Ministro de Relaciones Exteriores a los Estados Unidos de América, y encargan su Despacho al Presidente del Consejo de Ministros", entidad:"PRESIDENCIA DEL CONSEJO DE MINISTROS", enlace:"https://busquedas.elperuano.pe/dispositivo/EX/2587399-2", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000080-2026-INACAL/DM", rango:"Res", sector:"PRODUCE", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Aprueban la Norma Metrológica Peruana NMP 021:2026 “Equipos de Medición de la Energía Eléctrica (c.a.). Inspección de aceptación – Parte 31: Requisitos particulares para medidores estáticos de energía activa (clases 0,2 S; 0,5 S; 1 y 2)”", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586610-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN", numero:"I000224-2026-MTC/24-DE", rango:"Res", sector:"MTC", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Designan Asesor II de la Dirección Ejecutiva del Programa Nacional de Telecomunicaciones – PRONATEL", entidad:"TRANSPORTES Y COMUNICACIONES", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586786-1", verificado:true, evidencia:"oficial" },
     { tipo:"RESOLUCIÓN DIRECTORAL", numero:"000035-2026-INACAL/DN", rango:"Res", sector:"PRODUCE", fecha:"2026-12-28", origen:"ejecutivo", accion:"promulgada", sumilla:"Dejan sin efecto Normas Técnicas Peruanas sobre leche y productos lácteos y otros", entidad:"PRODUCE", enlace:"https://busquedas.elperuano.pe/dispositivo/NL/2586908-1", verificado:true, evidencia:"oficial" },
