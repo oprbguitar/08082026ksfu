@@ -1,5 +1,5 @@
 {
-  "version": "20261229.0205",
-  "actualizado": "2026-12-29T02:05:00-05:00",
+  "version": "20261229.1458",
+  "actualizado": "2026-12-29T14:58:00-05:00",
   "nota": "Sello de publicacion. Debe coincidir con GOVISOR.meta.version en data.js. Al cambiarlo, cada visor abierto se recarga con los datos nuevos."
 }
